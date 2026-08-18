@@ -1,0 +1,522 @@
+/* Estilos generales */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; /* Color de fondo suave */
+}
+
+header, footer {
+    h1 {
+        font-family: 'Times New Roman', serif; /* Cambia 'Times New Roman' por el nombre de la fuente que desees usar */
+    }
+    background-color: #fde4d7; /* Color de fondo para el encabezado y pie de página */
+    color: rgb(220, 199, 107);
+    padding: 10px 0;
+    text-align: center;
+}
+.fas.fa-shopping-cart {
+    font-size: 30px; /* Cambia el tamaño del ícono */
+    color: #ffffff; /* Cambia el color del ícono */
+    cursor: pointer; /* Cambia el cursor a una mano cuando pasas sobre el ícono */
+}
+/* Estilos para la barra de navegación */
+nav {
+    text-align: center; /* Centra los elementos de la navegación */
+}
+
+nav ul {
+    padding: 0;
+    margin: 0;
+    list-style-type: none; /* Elimina los estilos de lista predeterminados */
+    display: flex; /* Utiliza flexbox para alinear los elementos */
+    justify-content: center; /* Centra los elementos horizontalmente */
+    align-items: center; /* Centra los elementos verticalmente */
+}
+
+nav li {
+    margin: 0 20px; /* Añade espacio horizontal entre los elementos */
+}
+
+/*AQUI VA LA Separacion
+/* General styles */
+
+  /*AQUI LA IMAGEN GRANDOTA*/
+img {
+    width: 100%;
+    height: auto;
+        position: relative;
+        text-align: center;
+        padding: 20px;
+        border: 10px solid rgb(57, 156, 193); /* Agrega un borde sólido de 2px de grosor en color negro */
+    box-sizing: border-box;
+  }
+
+
+  /* Header and footer styles */
+  header,
+  footer {
+    background-color: #fde4d7; /* Pale pink background color */
+    color: rgb(220, 199, 107); /* Golden text color */
+    padding: 10px 0;
+  }
+  
+  header h1,
+  footer h1 {
+    font-family: 'Times New Roman', serif; /* Times New Roman font for titles */
+  }
+
+  /* Navigation styles */
+  nav {
+    text-align: center;
+  }
+  
+  nav a {
+    color: #ffffff; /* White text color */
+    /* Add more styles if necessary */
+  }
+  
+  /* Catalogo-INDEX 2 - NO TOCAR */
+  .productos-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around; /* Esto distribuirá el espacio uniformemente alrededor de los productos */
+    align-items: flex-start; /* Alinea los productos al inicio de la línea */
+}
+
+.producto {
+    width: calc(33.33% - 20px); /* Ajusta esto según el ancho de tus productos */
+    margin: 10px; /* Añade un margen para separar los productos */
+    box-sizing: border-box; /* Asegúrate de que el padding y el borde estén incluidos en el ancho */
+}
+
+/* Tus estilos existentes para las imágenes y el efecto hover */
+.producto img {
+    border: none;
+    width: 100%; /* Ajusta el ancho de la imagen al contenedor del producto */
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.producto img:hover {
+    transform: scale(1.1);
+}
+
+
+
+/* adicionales (creo que no sirven) */
+.btn-agregar {
+    stroke: aliceblue;
+  }
+nav a {
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    color: #333; /* Cambia el color del texto de los enlaces */
+    font-weight: bold; /* Hace el texto de los enlaces más grueso */
+}
+
+
+/* Estilos para el ícono del carrito */
+.fas.fa-shopping-cart {
+    position: relative; /* Posicionamiento relativo para ajustar la ubicación */
+    top: 2px; /* Ajusta la posición vertical del ícono */
+    margin-right: 15px; /* Añade espacio a la derecha del ícono del carrito */
+}
+
+/*BARRA DE NAVEGACION*/
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+main {
+    padding: 15px;
+}
+/* Estilos para la sección de introducción NO TOCAR */
+#introduccion {
+    text-align: center;
+    padding: 20px;
+}
+
+#introduccion img {
+    max-width: 150%;
+    height: auto;
+}
+/* Estilos para los enlaces LISTO NO TOCAR */
+#enlaces-rapidos h2 {
+    text-align: center; /* Esto centrará el texto del título */
+}
+.enlace-rapido {
+    display: flex; /* Utiliza flexbox para los elementos internos */
+    justify-content: center; /* Centra los elementos horizontalmente */
+    align-items: center; /* Centra los elementos verticalmente */
+    margin-bottom: 20px;
+}
+.enlace-rapido img {
+    width: 150px; /* Establece el ancho deseado para las imágenes */
+    height: auto; /* Ajusta automáticamente la altura para mantener la proporción */
+    margin:  10px; /* Añade un margen horizontal entre las imágenes */
+    border: 2px solid #ddd;
+}
+
+.enlace-rapido img:hover {
+    transform: scale(1.1); /* Escala las imágenes al pasar el ratón */
+    border-color: #1eeefd;
+}
+button {
+    background-color: #ffc547;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+#boton-catalogo {
+    background-color: #ffc547; /* Color de fondo */
+    color: white; /* Color del texto */
+    border: none; /* Sin borde */
+    padding: 10px 20px; /* Relleno */
+    margin-top: 10px; /* Margen superior */
+    cursor: pointer; /* Cursor en forma de mano al pasar el ratón */
+    display: block; /* Hacer que el botón sea un bloque para ocupar su propia línea */
+    width: auto; /* Ancho automático basado en el contenido */
+    text-align: center; /* Texto centrado */
+    margin-left: auto; /* Margen izquierdo automático */
+    margin-right: auto; /* Margen derecho automático */
+}
+
+/*PAGINA 3 CARRITO*/
+.carrito-container {
+    display: flex; /* Utiliza flexbox para los elementos internos */
+    justify-content: space-around; /* Distribuye los elementos uniformemente con espacio alrededor */
+    align-items: center; /* Centra los elementos verticalmente */
+    margin-bottom: 20px;
+}
+
+.carrito-container .img-pequena {
+    width: 175px; /* Establece el ancho deseado para las imágenes */
+    height: auto; /* Ajusta automáticamente la altura para mantener la proporción */
+    margin: 20px; /* Aumenta el margen para más separación entre las imágenes */
+    border: none; /* Elimina el borde */
+    transition: transform 0.3s ease; /* Suaviza la transición del efecto hover */
+}
+
+.carrito-container .img-pequena:hover {
+    transform: scale(1.1); /* Escala las imágenes al pasar el ratón */
+}
+
+
+/* Estilos para el llamado a la acción */
+#llamado-accion {
+    background-color: #5cb85c; /* Color verde para el fondo */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+#llamado-accion button {
+    background-color: #4cae4c; /* Un tono de verde más oscuro para el botón */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+/*BORRE CODIGO - Termina pag 1*/
+
+/*PAGINA 4- NO TOCAR*/
+/* Estilos para el formulario de contacto */
+#contact-form {
+    max-width: 600px; /* Ancho máximo del formulario */
+    margin: auto; /* Centrar el formulario en la página */
+    padding: 1.5rem; /* Espaciado interno */
+    background-color: #f8f9fa; /* Color de fondo */
+    border-radius: 0.5rem; /* Bordes redondeados */
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Estilos para los campos de entrada */
+#contact-form .form-control {
+    margin-bottom: 1rem; /* Espaciado entre campos */
+    padding: 0.75rem; /* Espaciado interno */
+    border: 1px solid #ced4da; /* Borde */
+    border-radius: 0.25rem; /* Bordes redondeados */
+    font-size: 1rem; /* Tamaño de letra */
+}
+
+/* Estilos para el botón de envío */
+#contact-form .btn-primary {
+    width: 100%; /* Ancho completo */
+    padding: 0.75rem; /* Espaciado interno */
+    border-radius: 0.25rem; /* Bordes redondeados */
+    font-size: 1rem; /* Tamaño de letra */
+    color: #fff; /* Color del texto */
+    background-color: #007bff; /* Color de fondo */
+    border-color: #007bff; /* Color del borde */
+}
+
+#contact-form .btn-primary:hover {
+    background-color: #0056b3; /* Color de fondo al pasar el ratón */
+    border-color: #004085; /* Color del borde al pasar el ratón */
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+}
+/*PAGINA 5*/
+#suscripcion {
+    max-width: 600px; /* Define un ancho máximo para la sección de suscripción */
+    margin: 0 auto; /* Centra la sección horizontalmente en la página */
+}
+
+#form-suscripcion input[type="email"] {
+    width: calc(100% - 120px); /* Asegura que el campo de correo electrónico ocupe todo el ancho disponible menos el ancho del botón */
+    padding: 10px; /* Añade algo de relleno para que sea más fácil de leer */
+    border: 1px solid #ccc; /* Un borde sutil */
+    border-radius: 5px; /* Bordes redondeados para un aspecto más suave */
+}
+
+#form-suscripcion button {
+    width: 120px; /* Ancho fijo para el botón */
+    background-color: #ffc547; /* Color de fondo para el botón */
+    color: #ffffff; /* Color del texto */
+    padding: 10px; /* Relleno alrededor del texto */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor a una mano cuando se pasa por encima */
+}
+#blog {
+    max-width: 600px; /* Define un ancho máximo para la sección del blog */
+    margin: 0 auto; /* Centra la sección horizontalmente en la página */
+}
+
+#form-comentarios .campo-formulario {
+    margin-bottom: 15px; /* Ajusta el espacio entre los campos */
+}
+
+#form-comentarios label {
+    display: block; /* Hace que la etiqueta se muestre en una línea propia */
+    margin-bottom: 5px; /* Espacio entre la etiqueta y el campo de entrada */
+}
+
+#form-comentarios input[type="text"],
+#form-comentarios textarea {
+    width: 100%; /* Asegura que los campos ocupen todo el ancho disponible */
+    padding: 10px; /* Añade algo de relleno para que sea más fácil de leer */
+    border: 1px solid #ccc; /* Un borde sutil */
+    border-radius: 5px; /* Bordes redondeados para un aspecto más suave */
+}
+
+#form-comentarios button {
+    background-color: #ffc547; /* Color de fondo para el botón */
+    color: #ffffff; /* Color del texto */
+    padding: 10px 20px; /* Relleno alrededor del texto */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor a una mano cuando se pasa por encima */
+}
+.galeria {
+    display: flex;
+    overflow-x: auto; /* Agrega una barra de desplazamiento horizontal si el contenido excede el ancho */
+    justify-content: flex-start; /* Alinea las imágenes al principio del contenedor */
+    align-items: center;
+    gap: 20px; /* Espacio entre las imágenes */
+    padding: 20px; /* Agrega un pequeño relleno alrededor de la galería */
+}
+
+.galeria img {
+    max-width: 300px; /* Define un ancho máximo para las imágenes */
+    height: auto;
+}
+
+.galeria img:last-child {
+    margin-right: 0; /* Elimina el margen derecho de la última imagen para evitar un espacio adicional */
+}
+
+/*PAGINA 6*/
+#map {
+    height: 500px;
+    width: 100%;
+  }
+  
+/*AQUI BORRE*/
+/*PAGINA 7*/
+#barra-progreso-container {
+    width: 100%;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative; /* Posicionamiento relativo para el contenedor */
+}
+
+#barra-progreso {
+    height: 20px;
+    background-color: #4caf50;
+    width: 25%; /* Ajusta este valor según el progreso actual */
+    border-radius: 5px;
+    transition: width 0.5s ease-in-out;
+    display: flex; /* Usa flexbox para centrar el contenido */
+    align-items: center; /* Centra verticalmente */
+    justify-content: center; /* Centra horizontalmente */
+}
+
+#porcentaje-progreso {
+    color: white; /* Color del texto */
+    font-weight: bold; /* Negrita para el texto */
+    position: absolute; /* Posicionamiento absoluto para el texto */
+}
+/* Estilos para botones de promoción */
+.fc-event {
+    background-color: #2196F3; /* Azul */
+    color: white; /* Texto en blanco */
+    padding: 5px 10px; /* Espaciado interno */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer; /* Cursor en forma de mano al pasar el mouse */
+    font-size: 0.9em; /* Tamaño de texto adecuado */
+    transition: background-color 0.3s; /* Transición suave del color de fondo */
+}
+
+.fc-event:hover {
+    background-color: #1E88E5; /* Azul más oscuro al pasar el mouse */
+    border-color: #004085; /* Color del borde al pasar el ratón */
+}
+#detalles-compras {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; /* Espacio entre elementos */
+    justify-content: flex-start;
+}
+
+.producto-historial {
+    background-color: #f9f9f9; /* Color de fondo ligero */
+    border: 1px solid #ddd; /* Borde ligero */
+    border-radius: 5px; /* Bordes redondeados */
+    padding: 10px;
+    width: 200px; /* Ancho de cada tarjeta */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centrar contenido */
+}
+
+.producto-historial img {
+    max-width: 100%;
+    height: auto; /* Imagen ajustada */
+    border: none;
+}
+
+.producto-historial h3 {
+    font-size: 1em; /* Tamaño de fuente más pequeño */
+    margin: 10px 0 5px; /* Espaciado del título */
+    text-align: center;
+}
+
+.producto-historial p {
+    font-size: 0.9em; /* Tamaño de fuente más pequeño */
+    color: #666; /* Color de texto */
+    margin: 5px 0; /* Espaciado del precio */
+    text-align: center;
+}
+
+
+/*NO TOCAR DE AQUI PARA ABAJO*/
+/*PAGINA8*/
+.logos img {
+    width: 20%;
+    height: auto;
+    margin: 0 55px 20px;
+    transition: transform 0.3s ease;
+    border: none;
+    margin-bottom: 50px;
+    cursor: pointer;
+}
+.logos img:hover {
+    transform: scale(1.1);
+}
+
+/*NO TOCAR*/
+/*PAGINA 9*/
+/* Estilos para la sección de recursos */
+#recursos {
+    padding: 20px;
+}
+
+.recurso, .documento, .video {
+    margin-bottom: 20px;
+}
+
+.recurso img, .video video {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+.recurso img {
+    background-color: #f9f9f9; /* Color de fondo ligero */
+    border: 1px solid #ddd; /* Borde ligero */
+    border-radius: 5px; /* Bordes redondeados */
+    padding: 10px;
+    width: 200px; /* Ancho de cada tarjeta */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centrar contenido */
+}
+.recurso img:hover {
+    transform: scale(1.1);
+}
+
+/* Estilos para los botones */
+.btn {
+    background-color: #ffc547; /* Color de fondo del botón */
+    color: white; /* Color del texto */
+    border: none; /* Sin bordes */
+    padding: 10px 20px; /* Espaciado interno */
+    margin-top: 10px; /* Margen superior */
+    cursor: pointer; /* Cursor en forma de mano al pasar el ratón */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    display: inline-block; /* Permite aplicar margen y padding */
+    border-radius: 5px; /* Bordes redondeados */
+    transition: background-color 0.3s ease; /* Transición suave del color de fondo */
+}
+
+.btn:hover {
+    background-color: #e6b040; /* Color de fondo al pasar el ratón */
+}
+
+/* Contenedor responsivo para videos */
+.contenedor-video {
+    position: relative;
+    padding-bottom: 56.25%; /* Relación de aspecto 16:9 */
+    height: 0;
+    overflow: hidden;
+    max-width: 100%; /* Asegura que el contenedor no sobrepase el ancho de su contenedor padre */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Opcional: Añade una sombra para darle profundidad */
+    border-radius: 10px; /* Opcional: Bordes redondeados para un look más suave */
+}
+
+.contenedor-video iframe,
+.contenedor-video video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none; /* Elimina el borde por defecto del iframe */
+}
+
+

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>La Florería de Eduardo</h1>
+        <nav>
+            <ul>
+                <li><a href="index3.html"><i class="fas fa-shopping-cart"></i></a></li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index2.html">Catálogo</a></li>
+                <li><a href="index5.html">Garantía</a></li>
+                <li><a href="index9.html">Recursos</a></li>
+                <li><a href="index8.html">Nosotros</a></li>
+                <li><a href="index6.html">Perfil y Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        
+        <section class="productos-container">
+
+            <div class="producto" id="producto1">
+                <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=400&auto=format&fit=crop&q=80" alt="Amor eterno"                <h3>"Amor eterno"</h3>
+                <p>Arreglo sencillo para una ocasión especial.</p>
+                <p>$200</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('producto1')">Agregar al Carrito</button>
+            </div>
+
+            <div class="producto" id="producto2">
+                <img src="https://plus.unsplash.com/premium_photo-1674197189331-8eba36abd709?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Amor para siempre" class="img-pequena">                <h3>"Amor para siempre"</h3>
+                <p>Arreglo elaborado con detalles.</p>
+                <p>$250</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('producto2')">Agregar al Carrito</button>
+            </div>
+
+            <div class="producto" id="producto3">
+                <img src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?w=400&auto=format&fit=crop&q=80" alt="Arreglo Lirios" class="img-pequena">                <h3>Arreglo "Lirios"</h3>
+                <p>Conjunto de rosas y lirios en tonos rojos.</p>
+                <p>$199</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('producto3')">Agregar al Carrito</button>
+            </div>
+
+            <div class="producto" id="producto4">
+                <img src="https://images.unsplash.com/photo-1531120364508-a6b656c3e78d?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Decoración de mesa" class="img-pequena">                <h3>Decoración de mesa</h3>
+                <p>Arreglo sencillo tipo decoración.</p>
+                <p>$100</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('producto4')">Agregar al Carrito</button>
+            </div>
+            <div class="producto" id="producto5">
+                <img src="https://images.unsplash.com/photo-1533616688419-b7a585564566?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Producto 5" class="img-pequena">
+                <h3>Ramo "verano"</h3>
+                <p>Ramo en tonos dorados.</p>
+                <p>$250</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('producto5')">Agregar al Carrito</button>
+            </div>
+            <div class="producto" id="producto6">
+                <img src="https://images.unsplash.com/photo-1480511361210-b1b966c8d614?q=80&w=721&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Producto 6" class="img-pequena">
+                <h3>Ramo "invierno"</h3>
+                <p>Ramo en tonos blancos.</p>
+                <p>$300</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('producto6')">Agregar al Carrito</button>
+            </div>
+            <div class="producto" id="producto7">
+                <img src="https://images.unsplash.com/photo-1601753016831-a7d97aaf16ab?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Producto 7" class="img-pequena">
+                <h3>"Amor verdadero"</h3>
+                <p>Rosas y flores pequeñas para decorar.</p>
+                <p>$200</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('producto7')">Agregar al Carrito</button>
+            </div> 
+            <div class="producto" id="producto8">
+                <img src="https://images.unsplash.com/photo-1615385639736-362b69696227?q=80&w=761&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Producto 8" class="img-pequena">
+                <h3>Rosas</h3>
+                <p>Ideales para una cita.</p>
+                <p>$150</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('producto8')">Agregar al Carrito</button>
+            </div> 
+            <div class="producto" id="producto9">
+                <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Producto 9" class="img-pequena">
+                <h3>Rosas variadas</h3>
+                <p>Perfectas para darle color a tu vida.</p>
+                <p>$190</p>
+                <button class="btn-agregar" onclick="agregarAlCarrito('producto9')">Agregar al Carrito</button>
+            </div> 
+        </section>
+    </main>
+<footer>
+    <p>© 2024 La Florería de Eduardo. Todos los derechos reservados.</p>
+</footer>
+<div id="index3"></div>
+<script src="pag2.js"></script>
+</body>
+</html>

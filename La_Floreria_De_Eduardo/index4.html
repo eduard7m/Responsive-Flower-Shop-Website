@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>La Florería de Eduardo</h1>
+        <nav>
+            <ul>
+                <li><a href="index3.html"><i class="fas fa-shopping-cart"></i></a></li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index2.html">Catálogo</a></li>
+                <li><a href="index5.html">Garantía</a></li>
+                <li><a href="index9.html">Recursos</a></li>
+                <li><a href="index8.html">Nosotros</a></li>
+                <li><a href="index6.html">Perfil y Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container mt-5">
+        <h2>FAQ - Contacto</h2>
+        <div id="accordion">
+        </div>
+        <section id="faq">
+            <h2>Preguntas Frecuentes</h2>
+            <div class="accordion" id="faqAccordion">
+                <!-- Pregunta: ¿Cómo puedo hacer un pedido? -->
+                <div class="card">
+                    <div class="card-header" id="headingOne">
+                        <h5 class="mb-0">
+                            <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                ¿Cómo puedo hacer un pedido?
+                            </button>
+                        </h5>
+                    </div>
+                    <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#faqAccordion">
+                        <div class="card-body">
+                            Puedes hacer un pedido en línea a través de nuestro catálogo o llamándonos directamente. Nuestro equipo te ayudará a elegir el mejor arreglo para tu ocasión.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pregunta: ¿Cuánto va a tardar mi pedido? -->
+                <div class="card">
+                    <div class="card-header" id="headingTwo">
+                        <h5 class="mb-0">
+                            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                ¿Cuánto va a tardar mi pedido?
+                            </button>
+                        </h5>
+                    </div>
+                    <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#faqAccordion">
+                        <div class="card-body">
+                            El tiempo de entrega puede variar según la ubicación y el tipo de arreglo seleccionado. Generalmente, los pedidos se entregan dentro de las 24 a 48 horas siguientes a la confirmación del pedido.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pregunta: ¿Recibo descuentos al ordenar regularmente? -->
+                <div class="card">
+                    <div class="card-header" id="headingThree">
+                        <h5 class="mb-0">
+                            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                ¿Recibo descuentos al ordenar regularmente?
+                            </button>
+                        </h5>
+                    </div>
+                    <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#faqAccordion">
+                        <div class="card-body">
+                            ¡Sí! Valoramos a nuestros clientes frecuentes y ofrecemos un programa de lealtad que incluye descuentos y promociones especiales. Regístrate en nuestro boletín para más información y para recibir actualizaciones sobre nuestras ofertas.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <h2>Nosotros te contactamos</h2>
+        <form id="contact-form">
+            <div class="form-group">
+                <label for="name">Nombre:</label>
+                <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Mensaje:</label>
+                <textarea class="form-control" id="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+    </main>
+    <footer>
+        <p>© 2024 La Florería de Eduardo. Todos los derechos reservados.</p>
+    </footer>
+    <script src="pag4.js"></script>
+</body>
+</html>
+
